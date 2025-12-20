@@ -1,0 +1,7 @@
+{
+  "name": "Deploy to Google Cloud Run",
+  "description": "Compila, publica y promueve artefactos Angular mediante pipelines estandarizados de DevSecOps.",
+  "iconName": "ibm",
+  "categories": ["Continuous integration", "Deployment"],
+  "filePatterns": ["angular", "javascript"]
+}
